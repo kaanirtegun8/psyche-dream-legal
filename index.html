@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="color-scheme" content="dark light" />
+  <title>Psyche Dream – Gizlilik Politikası / Privacy Policy</title>
+  <meta name="description" content="Psyche Dream gizlilik politikası (Türkçe & English)." />
+  <style>
+    :root {
+      --bg: #0f0c1a;
+      --card: #16112a;
+      --text: #f3f0ff;
+      --muted: #bdb5e6;
+      --line: rgba(255, 255, 255, .12);
+      --accent: #b58cff;
+      --accent2: #7c4dff;
+      --shadow: 0 14px 40px rgba(0, 0, 0, .35);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f3ff;
+        --card: #ffffff;
+        --text: #1b1630;
+        --muted: #4b3f78;
+        --line: rgba(20, 10, 60, .12);
+        --shadow: 0 12px 30px rgba(20, 10, 60, .10);
+      }
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 600px at 50% 0%, rgba(181, 140, 255, .18), transparent 55%),
+        radial-gradient(1000px 700px at 20% 20%, rgba(124, 77, 255, .12), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 48px 16px 20px;
+      text-align: center;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: color-mix(in oklab, var(--card) 88%, transparent);
+      box-shadow: var(--shadow);
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 0 18px rgba(181, 140, 255, .45);
+    }
+
+    h1 {
+      margin: 18px 0 8px;
+      font-size: clamp(22px, 2.6vw, 32px);
+      letter-spacing: .2px;
+    }
+
+    .sub {
+      margin: 0 auto;
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 14px;
+      padding: 0 10px;
+    }
+
+    main {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 18px 16px 60px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .card {
+      background: color-mix(in oklab, var(--card) 92%, transparent);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .card .inner {
+      padding: 18px 18px 8px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+      padding: 0 18px 16px;
+      color: var(--muted);
+      font-size: 13px;
+      border-top: 1px solid var(--line);
+      background: color-mix(in oklab, var(--card) 92%, transparent);
+    }
+
+    .meta b {
+      color: var(--text);
+      font-weight: 600
+    }
+
+    .langbar {
+      display: flex;
+      gap: 10px;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(180deg, color-mix(in oklab, var(--card) 92%, transparent), transparent);
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .tab {
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--text);
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    .tab[aria-selected="true"] {
+      border-color: color-mix(in oklab, var(--accent) 60%, var(--line));
+      background: color-mix(in oklab, var(--accent) 14%, transparent);
+    }
+
+    .pill {
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      color: var(--muted);
+    }
+
+    section {
+      padding: 10px 18px 18px;
+    }
+
+    h2 {
+      margin: 14px 0 8px;
+      font-size: 18px;
+    }
+
+    ul {
+      margin: 8px 0 0 18px
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none
+    }
+
+    a:hover {
+      text-decoration: underline
+    }
+
+    .muted {
+      color: var(--muted)
+    }
+
+    .note {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px dashed var(--line);
+      color: var(--muted);
+      background: color-mix(in oklab, var(--card) 94%, transparent);
+      font-size: 13px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 16px 40px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .hidden {
+      display: none
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="brand" aria-label="Psyche Dream">
+      <span class="dot" aria-hidden="true"></span>
+      <strong>Psyche Dream</strong>
+      <span class="pill">Gizlilik / Privacy</span>
+    </div>
+
+    <h1>Gizlilik Politikası / Privacy Policy</h1>
+    <p class="sub">
+      Bu sayfa Psyche Dream uygulamasının gizlilik politikasını Türkçe ve İngilizce olarak içerir.
+      <span class="muted">|</span>
+      This page contains Psyche Dream’s privacy policy in Turkish and English.
+    </p>
+  </header>
+
+  <main>
+    <article class="card">
+      <div class="langbar">
+        <div class="tabs" role="tablist" aria-label="Language">
+          <button class="tab" id="tab-tr" role="tab" aria-controls="panel-tr" aria-selected="true">Türkçe</button>
+          <button class="tab" id="tab-en" role="tab" aria-controls="panel-en" aria-selected="false">English</button>
+        </div>
+        <div class="pill">Son güncelleme / Last updated: <b>22.01.2026</b></div>
+      </div>
+
+      <div class="inner">
+        <div class="meta">
+          <div><b>Uygulama / App:</b> Psyche Dream</div>
+          <div><b>Geliştirici / Developer:</b> Bireysel (Individual)</div>
+          <div><b>Destek / Support:</b> <a href="mailto:mertkaan255@gmail.com">mertkaan255@gmail.com</a></div>
+        </div>
+
+        <!-- TR -->
+        <section id="panel-tr" role="tabpanel" aria-labelledby="tab-tr">
+          <p>
+            <b>Psyche Dream</b> olarak gizliliğinize önem veriyoruz. Bu politika, uygulamayı kullanırken hangi verileri
+            topladığımızı, nasıl işlediğimizi ve hangi durumlarda paylaştığımızı açıklar.
+          </p>
+
+          <h2>1) Toplanan Veriler</h2>
+          <p>Uygulamayı kullandığınızda aşağıdaki veriler işlenebilir:</p>
+          <ul>
+            <li><b>Rüya içerikleri ve metinleri</b> (kullanıcının manuel girdiği metinler)</li>
+            <li><b>Seçimler ve tercihler</b> (ör. ruh hali, analiz seviyesi gibi)</li>
+            <li><b>Cihaz ve kullanım verileri</b> (ör. hata kayıtları, performans bilgileri)</li>
+            <li><b>Abonelik durumu</b> (premium erişimin doğrulanması için)</li>
+          </ul>
+
+          <div class="note">
+            <b>Hesap / Login:</b> Psyche Dream’de <b>hesap oluşturma veya giriş (login) yoktur</b>.
+            E-posta/telefon gibi kimlik bilgileri uygulama içinde kullanıcı hesabı amacıyla toplanmaz.
+          </div>
+
+          <div class="note">
+            <b>Çerez / Cookie:</b> Psyche Dream bir mobil uygulamadır ve <b>web çerezlerini (cookies) kullanmaz</b>.
+          </div>
+
+          <h2>2) Verilerin Kullanım Amaçları</h2>
+          <ul>
+            <li>Rüya analizlerini oluşturmak ve göstermek</li>
+            <li>Uygulama deneyimini kişiselleştirmek</li>
+            <li>Hata ayıklama ve performans iyileştirmeleri yapmak</li>
+            <li>Premium erişimi ve abonelik durumunu doğrulamak</li>
+          </ul>
+
+          <h2>3) Üçüncü Taraf Hizmetler</h2>
+          <p>Aşağıdaki sağlayıcılar sınırlı ölçüde veri işleyebilir:</p>
+          <ul>
+            <li><b>OpenAI</b>: Rüya metninden analiz üretmek için</li>
+            <li><b>RevenueCat</b>: Abonelik ve premium durumunu yönetmek/doğrulamak için</li>
+            <li><b>Firebase</b>: Hizmet işleyişi ve güvenlik için (ör. hata/performans kayıtları veya uygulama
+              altyapısı)</li>
+          </ul>
+          <p class="muted">
+            Bu sağlayıcılar yalnızca hizmet sunmak amacıyla veriye erişir ve kendi gizlilik politikalarına tabidir.
+          </p>
+
+          <h2>4) Verilerin Saklanması</h2>
+          <ul>
+            <li>Analiz sonuçları ve bazı veriler <b>cihazınızda</b> saklanabilir.</li>
+            <li>Sunucu tarafı işleme, hizmeti sunmak için gerekli olan süre ve kapsamla sınırlıdır.</li>
+          </ul>
+
+          <h2>5) Abonelik ve Ödemeler</h2>
+          <ul>
+            <li>Tüm abonelik/ödeme işlemleri <b>App Store / Google Play</b> üzerinden yürütülür.</li>
+            <li>Ödeme bilgilerinizi (kart bilgisi vb.) biz görmeyiz ve saklamayız; bu bilgiler mağaza sağlayıcınız
+              tarafından yönetilir.</li>
+            <li>Abonelik iptali ve yönetimi mağaza hesap ayarlarınızdan yapılır.</li>
+          </ul>
+
+          <h2>6) Güvenlik</h2>
+          <p>
+            Verilerinizi korumak için makul teknik ve idari önlemler alıyoruz; ancak internet üzerinden hiçbir aktarım
+            %100 güvenli değildir.
+          </p>
+
+          <h2>7) Haklarınız</h2>
+          <p>
+            Verilerinizle ilgili erişim, düzeltme veya silme talepleriniz için bize ulaşabilirsiniz:
+            <a href="mailto:mertkaan255@gmail.com">mertkaan255@gmail.com</a>
+          </p>
+
+          <h2>8) Değişiklikler</h2>
+          <p>
+            Bu politika zaman zaman güncellenebilir. Güncel sürüm her zaman bu sayfada yayınlanır.
+          </p>
+        </section>
+
+        <!-- EN -->
+        <section id="panel-en" class="hidden" role="tabpanel" aria-labelledby="tab-en">
+          <p>
+            We respect your privacy. This policy explains what data we collect, how we use it, and when we share it.
+          </p>
+
+          <h2>1) Data We Collect</h2>
+          <p>We may process:</p>
+          <ul>
+            <li><b>Dream content and text</b> (user-provided)</li>
+            <li><b>Selections and preferences</b> (e.g., mood, analysis level)</li>
+            <li><b>Device and usage data</b> (e.g., crash logs, performance data)</li>
+            <li><b>Subscription status</b> (to verify premium access)</li>
+          </ul>
+
+          <div class="note">
+            <b>Accounts / Login:</b> Psyche Dream <b>does not require accounts</b> and there is <b>no login</b>.
+            We do not collect email/phone for user account purposes inside the app.
+          </div>
+
+          <div class="note">
+            <b>Cookies:</b> Psyche Dream is a mobile app and <b>does not use browser cookies</b>.
+          </div>
+
+          <h2>2) How We Use Data</h2>
+          <ul>
+            <li>Generate and display dream analyses</li>
+            <li>Personalize the experience</li>
+            <li>Improve stability and performance</li>
+            <li>Verify premium access and subscription status</li>
+          </ul>
+
+          <h2>3) Third-Party Services</h2>
+          <p>We may use:</p>
+          <ul>
+            <li><b>OpenAI</b> (analysis generation)</li>
+            <li><b>RevenueCat</b> (subscriptions & entitlement verification)</li>
+            <li><b>Firebase</b> (service operation and security, e.g., crash/performance or backend infrastructure)</li>
+          </ul>
+          <p class="muted">
+            These providers process data only to deliver their services and under their own privacy policies.
+          </p>
+
+          <h2>4) Data Storage</h2>
+          <ul>
+            <li>Some data may be stored on your <b>device</b>.</li>
+            <li>Server processing is limited to what’s necessary to provide the service.</li>
+          </ul>
+
+          <h2>5) Subscriptions & Payments</h2>
+          <ul>
+            <li>Subscriptions/payments are handled by the <b>App Store / Google Play</b>.</li>
+            <li>We do not see or store your payment details (e.g., card information). These are managed by your store
+              provider.</li>
+            <li>You can manage or cancel subscriptions in your store account settings.</li>
+          </ul>
+
+          <h2>6) Security</h2>
+          <p>
+            We take reasonable measures to protect your data, but no online transmission is 100% secure.
+          </p>
+
+          <h2>7) Your Rights</h2>
+          <p>
+            You can request access, correction, or deletion of your data by contacting:
+            <a href="mailto:mertkaan255@gmail.com">mertkaan255@gmail.com</a>
+          </p>
+
+          <h2>8) Changes</h2>
+          <p>
+            We may update this policy occasionally. The latest version will always be posted on this page.
+          </p>
+        </section>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="inner">
+        <h2>Terms of Use / Kullanım Şartları</h2>
+        <p class="muted">
+          Psyche Dream abonelikleri için Apple Standard EULA kullanılır:
+        </p>
+        <p>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">
+            https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+          </a>
+        </p>
+      </div>
+    </article>
+
+    <footer>
+      © <span id="year"></span> Psyche Dream • This page is intended for App Store / Google Play compliance.
+    </footer>
+  </main>
+
+  <script>
+    const tabTr = document.getElementById('tab-tr');
+    const tabEn = document.getElementById('tab-en');
+    const panelTr = document.getElementById('panel-tr');
+    const panelEn = document.getElementById('panel-en');
+
+    function setLang(lang) {
+      const isTR = lang === 'tr';
+      tabTr.setAttribute('aria-selected', String(isTR));
+      tabEn.setAttribute('aria-selected', String(!isTR));
+      panelTr.classList.toggle('hidden', !isTR);
+      panelEn.classList.toggle('hidden', isTR);
+      try { localStorage.setItem('psychedream_privacy_lang', lang); } catch (e) { }
+    }
+
+    tabTr.addEventListener('click', () => setLang('tr'));
+    tabEn.addEventListener('click', () => setLang('en'));
+
+    try {
+      const saved = localStorage.getItem('psychedream_privacy_lang');
+      if (saved === 'en') setLang('en');
+    } catch (e) { }
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
